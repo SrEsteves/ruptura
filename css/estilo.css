@@ -137,7 +137,7 @@ main:focus { outline: none; }
 .herois .cabeca { margin-bottom: 28px; }
 .abas { display: flex; gap: 8px; margin-bottom: clamp(40px, 5vw, 68px); padding-inline: 6px; }
 .com-js .abas { min-height: 152px; }
-.aba { flex: 1 1 0; min-width: 0; padding: 0; border: 0; background: none; color: var(--cinza); font: 600 1.0625rem/1 var(--letreiro); font-stretch: 90%; cursor: pointer; transition: transform .14s var(--mola); }
+.aba { flex: 1 1 0; min-width: min-content; padding: 0; border: 0; background: none; color: var(--cinza); font: 600 1.0625rem/1 var(--letreiro); font-stretch: 90%; cursor: pointer; transition: transform .14s var(--mola); }
 .aba-quadro { position: relative; display: block; overflow: hidden; height: 112px; border: 3px solid var(--fio); background: radial-gradient(circle, var(--ponto) 1.1px, transparent 1.4px) 0 0 / 6px 6px, linear-gradient(var(--cor-clara), var(--cor-funda)); transform: skewX(-6deg); }
 .aba-quadro::after { content: ""; position: absolute; inset: 0; background: rgb(8 12 20 / .34); transition: opacity .12s ease-out; }
 .aba-quadro img { width: 116%; max-width: none; height: 100%; margin-left: -8%; object-fit: cover; object-position: 50% 0; transform: skewX(6deg); }
@@ -155,7 +155,7 @@ main:focus { outline: none; }
 .com-js .ficha { margin-top: 0; scroll-margin-top: 250px; }
 .com-js .ficha:not(.ativa) { display: none; }
 .ficha-arte { position: relative; margin-right: -72px; background: linear-gradient(transparent 40%, var(--cor-funda) 96%), radial-gradient(circle, var(--ponto) 1.5px, transparent 1.8px) 0 0 / 9px 9px, linear-gradient(100deg, var(--cor-clara), var(--cor) 62%, var(--cor-funda)); }
-.ficha-heroi { position: absolute; left: 0; bottom: 0; width: calc(100% - var(--arte-dir, 48px)); max-width: none; height: var(--arte-alta, 107%); object-fit: contain; object-position: var(--arte-x, 50%) var(--arte-y, 100%); }
+.ficha-heroi { position: absolute; left: 0; bottom: 0; width: calc(100% - var(--arte-dir, 48px)); max-width: none; height: var(--arte-alta, 107%); object-fit: contain; object-position: var(--arte-x, 50%) var(--arte-y, 100%); pointer-events: none; }
 .ficha-nome { position: absolute; left: 24px; bottom: 26px; width: min(52%, 380px); }
 .ficha-nome img { width: 100%; }
 .ficha-texto { position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: center; padding: 40px 40px 40px 108px; background: var(--papel); clip-path: polygon(68px 0, 100% 0, 100% 100%, 0 100%); }
@@ -273,12 +273,19 @@ main:focus { outline: none; }
   .ficha-texto { padding: 36px 28px 36px 84px; clip-path: polygon(50px 0, 100% 0, 100% 100%, 0 100%); }
   .ficha-texto::before { clip-path: polygon(56px 0, 100% 0, 100% 100%, 6px 100%); }
   .ficha-arte { margin-right: -54px; }
+  .aba { font-size: .9375rem; font-stretch: 80%; }
   .aba-quadro { height: 92px; }
-  .com-js .abas { min-height: 132px; }
+  .com-js .abas { min-height: 130px; }
   .caminho { --vao: 80px; grid-template-columns: 180px minmax(0, 1fr) minmax(0, 1fr); }
   .caminho-passo > div { padding-inline: 28px; }
   .caminho-passo::before { width: 40px; }
   .caminho-passo + .caminho-passo::before { width: 60px; }
+}
+
+/* Coluna estreita: o desenho largo cresce a partir do corpo do herói e sai pela beirada, em vez de sobrar parede em cima. */
+@media (min-width: 900px) and (max-width: 1160px) {
+  .ficha-arte { overflow-x: clip; }
+  .ficha-heroi { scale: var(--arte-cresce, 1); transform-origin: var(--arte-foco, 50%) 100%; }
 }
 
 @media (max-width: 1000px) {
@@ -309,11 +316,11 @@ main:focus { outline: none; }
   .jogo-grade { grid-template-columns: minmax(0, 1fr); }
   .mapa { margin-inline: calc(var(--lado-min) * -1); }
 
-  .abas { flex-wrap: wrap; justify-content: center; gap: 14px 10px; }
-  .com-js .abas { min-height: 278px; }
-  .com-js .ficha { scroll-margin-top: 310px; }
-  .aba { flex: 0 0 calc((100% - 30px) / 4); }
-  .fichas { margin-inline: calc(var(--lado-min) * -1); }
+  /* Duas linhas de cinco. A coluna nunca fica mais estreita que o nome, seja qual for a letra do aparelho. */
+  .abas { display: grid; grid-template-columns: repeat(5, minmax(min-content, 1fr)); gap: 14px 10px; }
+  .com-js .abas { min-height: 274px; }
+  .com-js .ficha { scroll-margin-top: 330px; }
+  .fichas { margin-inline: calc(var(--lado-min) * -1); overflow-x: clip; }
   .ficha { display: block; min-height: 0; }
   .ficha-arte { height: clamp(330px, 88vw, 600px); margin-right: 0; }
   .ficha-heroi { width: 100%; }
@@ -369,9 +376,10 @@ main:focus { outline: none; }
   .mapa-placas li { padding: 2px 9px 3px; font-size: .875rem; }
 
   .abas { gap: 12px 6px; padding-inline: 4px; }
-  .aba { flex-basis: calc((100% - 18px) / 4); font-size: 1rem; }
+  .aba { font-size: .875rem; font-stretch: 75%; }
   .aba-quadro { height: 62px; }
-  .com-js .abas { min-height: 218px; }
+  .com-js .abas { min-height: 210px; }
+  .com-js .ficha { scroll-margin-top: 276px; }
 
   .altura-grade { grid-template-columns: minmax(0, 1fr); }
   .altura-voo > img { aspect-ratio: 4 / 3; object-fit: cover; object-position: 62% 0; }
@@ -407,6 +415,9 @@ main:focus { outline: none; }
 }
 
 @media (max-width: 359px) {
+  .abas { grid-template-columns: repeat(4, minmax(min-content, 1fr)); }
+  .com-js .abas { min-height: 321px; }
+  .com-js .ficha { scroll-margin-top: 300px; }
   .dupla { grid-template-columns: 112px minmax(0, 1fr); gap: 14px; }
   .dupla-rosto { height: 84px; }
 }

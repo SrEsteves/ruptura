@@ -109,11 +109,31 @@
       <div class="miolo">
         <div class="cabeca">
           <h2 id="t-herois">Os heróis</h2>
-          <p>Cada um tem uma passiva, três habilidades, uma suprema e um movimento só dele. Dez já entram em partida. Aqui estão sete.</p>
+          <p>Cada um tem uma passiva, três habilidades, uma suprema e um movimento só dele. São dez, e todos já entram em partida.</p>
         </div>
         <div class="abas"></div>
         <div class="fichas">
 <!-- Para pôr um herói novo: copie um <section class="ficha"> inteiro e troque os textos, as cores e as imagens. A aba aparece sozinha. -->
+          <section class="ficha" id="vertice" data-nome="Vértice" style="--cor-clara:#3fa7b0;--cor:#1f7680;--cor-funda:#0c2c32;--arte-x:100%;--arte-y:0%;--arte-alta:100%;--arte-dir:0px">
+            <div class="ficha-arte">
+              <img class="ficha-heroi" src="img/herois/vertice.webp" width="1120" height="1036" loading="lazy" decoding="async" alt="Vértice, de traje petróleo quase preto, faixa branca no peito e lentes grandes, balança num fio e lança outro com a mão aberta.">
+              <h3 class="ficha-nome"><img src="img/herois/vertice-nome.webp" width="560" height="197" loading="lazy" decoding="async" alt="Vértice"></h3>
+            </div>
+            <div class="ficha-texto">
+              <p class="ficha-titulo">O Acrobata de Fibra</p>
+              <p class="ficha-classe">Assassino</p>
+              <blockquote class="ficha-fala"><p>“Eu colo o fio em você e escolho quem voa.”</p></blockquote>
+              <ul class="golpes">
+                <li><img src="img/herois/vertice-p.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><span class="tecla tecla-passiva">Passiva</span> Ritmo de Pouso</p><p>Finca um gancho onde pousa e, se abater alguém, volta para lá.</p></div></li>
+                <li><img src="img/herois/vertice-q.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">Q</kbd> Tração</p><p>Cola o fio num inimigo e vai até ele, ou o puxa contra a parede.</p></div></li>
+                <li><img src="img/herois/vertice-w.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">W</kbd> Pêndulo</p><p>Crava o fio no chão e gira nele, por cima de parede e de gente.</p></div></li>
+                <li><img src="img/herois/vertice-e.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">E</kbd> Arrepio</p><p>Sente o golpe antes, não se fere e cola o fio em quem bateu.</p></div></li>
+                <li><img src="img/herois/vertice-r.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">R</kbd> Perímetro</p><p>Salta girando e enrola todos em volta. No fim, prende quem ficou.</p></div></li>
+                <li><img src="img/herois/vertice-f.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">F</kbd> Carretel</p><p>Balança rente aos prédios, gruda na parede e sobe ao telhado.</p></div></li>
+              </ul>
+            </div>
+          </section>
+
           <section class="ficha ativa" id="estopim" data-nome="Estopim" style="--cor-clara:#d58a35;--cor:#8c2f38;--cor-funda:#4a1c14;--arte-x:100%;--arte-dir:0px">
             <div class="ficha-arte">
               <img class="ficha-heroi" src="img/herois/estopim.webp" width="900" height="997" loading="lazy" decoding="async" alt="Estopim, de armadura vinho com uma rachadura acesa no peito, dispara um raio amarelo pela palma da mão.">
@@ -134,7 +154,7 @@
             </div>
           </section>
 
-          <section class="ficha" id="estrondo" data-nome="Estrondo" style="--cor-clara:#7f82c4;--cor:#544c94;--cor-funda:#1f1d44">
+          <section class="ficha" id="estrondo" data-nome="Estrondo" style="--cor-clara:#7f82c4;--cor:#544c94;--cor-funda:#1f1d44;--arte-cresce:1.4;--arte-foco:62%">
             <div class="ficha-arte">
               <img class="ficha-heroi" src="img/herois/estrondo.webp" width="1100" height="905" loading="lazy" decoding="async" alt="Estrondo, de capa roxa rasgada e máscara, ergue um martelo de cabo comprido.">
               <h3 class="ficha-nome"><img src="img/herois/estrondo-nome.webp" width="560" height="155" loading="lazy" decoding="async" alt="Estrondo"></h3>
@@ -234,6 +254,46 @@
             </div>
           </section>
 
+          <section class="ficha" id="hellfire" data-nome="Hellfire" style="--cor-clara:#8d4a3c;--cor:#5a2420;--cor-funda:#1d0d0c;--arte-cresce:1.5;--arte-foco:86%">
+            <div class="ficha-arte">
+              <img class="ficha-heroi" src="img/herois/hellfire.webp" width="1300" height="912" loading="lazy" decoding="async" alt="Hellfire, uma caveira em chamas de jaqueta de couro preta, balança uma corrente grossa com a ponta pegando fogo.">
+              <h3 class="ficha-nome"><img src="img/herois/hellfire-nome.webp" width="560" height="134" loading="lazy" decoding="async" alt="Hellfire"></h3>
+            </div>
+            <div class="ficha-texto">
+              <p class="ficha-titulo">O Que Ficou no Cais</p>
+              <p class="ficha-classe">Lutador</p>
+              <blockquote class="ficha-fala"><p>“O fogo desce da minha cabeça e anda na corrente: ora no punho, ora na ponta.”</p></blockquote>
+              <ul class="golpes">
+                <li><img src="img/herois/hellfire-p.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><span class="tecla tecla-passiva">Passiva</span> Pavio</p><p>Golpe com o lado aceso queima, e o fogo corre para o outro.</p></div></li>
+                <li><img src="img/herois/hellfire-q.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">Q</kbd> Baque</p><p>Ergue a corrente e bate no chão em linha. Quem está preso vai junto.</p></div></li>
+                <li><img src="img/herois/hellfire-w.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">W</kbd> Meia-Volta</p><p>Varre a frente de lado a lado, e o fogo troca de ponta.</p></div></li>
+                <li><img src="img/herois/hellfire-e.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">E</kbd> Tranca</p><p>Enrola a corrente num inimigo, que fica preso. Depois pode puxá-lo.</p></div></li>
+                <li><img src="img/herois/hellfire-r.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">R</kbd> Revoada</p><p>Vira fumaça, e a roda de corvos paralisa quem estiver dentro.</p></div></li>
+                <li><img src="img/herois/hellfire-f.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">F</kbd> Fogo no Mato</p><p>Põe fogo num arbusto e mostra quem estava escondido nele.</p></div></li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="ficha" id="julgamento" data-nome="Julgamento" style="--cor-clara:#a08657;--cor:#5c4a2e;--cor-funda:#1d160c">
+            <div class="ficha-arte">
+              <img class="ficha-heroi" src="img/herois/julgamento.webp" width="820" height="1147" loading="lazy" decoding="async" alt="Julgamento, de camisa preta com meia caveira dourada no peito, segura uma pistola e leva um rifle nas costas.">
+              <h3 class="ficha-nome"><img src="img/herois/julgamento-nome.webp" width="560" height="95" loading="lazy" decoding="async" alt="Julgamento"></h3>
+            </div>
+            <div class="ficha-texto">
+              <p class="ficha-titulo">O Armeiro</p>
+              <p class="ficha-classe">Atirador</p>
+              <blockquote class="ficha-fala"><p>“Eu tenho a arma certa para cada distância, e a terceira é a que decide.”</p></blockquote>
+              <ul class="golpes">
+                <li><img src="img/herois/julgamento-p.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><span class="tecla tecla-passiva">Passiva</span> Uma de Cada</p><p>Três armas diferentes no mesmo inimigo, e a terceira fere mais.</p></div></li>
+                <li><img src="img/herois/julgamento-q.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">Q</kbd> Costura</p><p>Solta dez balas seguidas no mesmo lugar, mesmo andando.</p></div></li>
+                <li><img src="img/herois/julgamento-w.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">W</kbd> Não Se Mexe</p><p>Planta uma mina. Quem pisa ouve o clique: se tira o pé, ela estoura.</p></div></li>
+                <li><img src="img/herois/julgamento-e.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">E</kbd> Cano Encostado</p><p>Dois tiros de escopeta à queima-roupa. O segundo empurra.</p></div></li>
+                <li><img src="img/herois/julgamento-r.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">R</kbd> Um Tiro Só</p><p>Ajoelha, mira e solta um tiro só, que corre 25&nbsp;metros.</p></div></li>
+                <li><img src="img/herois/julgamento-f.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">F</kbd> Arrombar</p><p>Mete o ombro na porta de um prédio e sai do outro lado.</p></div></li>
+              </ul>
+            </div>
+          </section>
+
           <section class="ficha" id="fogareu" data-nome="Fogaréu" style="--cor-clara:#2f62b8;--cor:#17398a;--cor-funda:#060f2a;--arte-y:52%">
             <div class="ficha-arte">
               <img class="ficha-heroi" src="img/herois/fogareu.webp" width="1300" height="813" loading="lazy" decoding="async" alt="Fogaréu, com o corpo em chamas azuis, voa deixando um rastro de fogo.">
@@ -283,7 +343,7 @@
       <div class="miolo">
         <div class="cabeca">
           <h2 id="t-duplas">Golpes feitos a dois</h2>
-          <p>Quatro duplas têm uma habilidade que só existe com os dois juntos, no mesmo time. Um chama, o outro responde. Aqui estão três.</p>
+          <p>Quatro duplas têm uma habilidade que só existe com os dois juntos, no mesmo time. Um chama, o outro responde.</p>
         </div>
         <article class="dupla">
           <div class="dupla-gente">
@@ -317,6 +377,17 @@
             <p>O raio de Estopim bate no escudo de Baluarte e abre em cinco.</p>
           </div>
           <div class="quadro dupla-foto"><img src="img/dupla-leque.webp" width="800" height="414" loading="lazy" decoding="async" alt="Cinco feixes de luz saem do escudo de Baluarte e acertam três inimigos."></div>
+        </article>
+        <article class="dupla">
+          <div class="dupla-gente">
+            <span class="dupla-rosto" style="--cor-clara:#8d4a3c;--cor-funda:#33191a"><img src="img/herois/hellfire-retrato.webp" width="400" height="500" loading="lazy" decoding="async" alt="Hellfire"></span>
+            <span class="dupla-rosto" style="--cor-clara:#a08657;--cor-funda:#3a2d1b"><img src="img/herois/julgamento-retrato.webp" width="400" height="500" loading="lazy" decoding="async" alt="Julgamento"></span>
+          </div>
+          <div class="dupla-texto">
+            <h3>Chumbo em Brasa</h3>
+            <p>A corrente de Hellfire acende as balas de Julgamento, e cada tiro queima.</p>
+          </div>
+          <div class="quadro dupla-foto"><img src="img/dupla-brasa.webp" width="700" height="360" loading="lazy" decoding="async" alt="Julgamento dispara a escopeta, e as brasas pegam em Maciço, que fica em chamas. Hellfire está ao lado."></div>
         </article>
       </div>
     </section>

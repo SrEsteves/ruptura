@@ -68,7 +68,7 @@
       escolhe(i);
       fichas[i].scrollIntoView({ behavior: 'instant' });
     };
-    escolhe(0);
+    escolhe(Math.max(0, fichas.findIndex((f) => f.classList.contains('ativa'))));
     pelaMarca();
     addEventListener('hashchange', pelaMarca);
   }
