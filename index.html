@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ruptura: MOBA 5x5 de heróis de quadrinho</title>
+  <meta name="description" content="Um MOBA 5x5 para PC com heróis de quadrinho, visto de cima, numa cidade à noite. O projeto, os desafios, o que está virando e o que imaginamos.">
+  <link rel="canonical" href="https://sresteves.github.io/ruptura/">
+  <meta name="author" content="SrEsteves">
+  <meta name="theme-color" content="#080c14">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Ruptura">
+  <meta property="og:title" content="Ruptura: MOBA 5x5 de heróis de quadrinho">
+  <meta property="og:description" content="Um MOBA 5x5 para PC com heróis de quadrinho, visto de cima, numa cidade à noite. O projeto, os desafios e o que imaginamos.">
+  <meta property="og:url" content="https://sresteves.github.io/ruptura/">
+  <meta property="og:image" content="https://sresteves.github.io/ruptura/img/compartilhar.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="O letreiro Ruptura sobre uma cidade à noite com chuva e, depois de uma rachadura, uma luta do jogo vista de cima.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="img/icone.svg" type="image/svg+xml">
+  <link rel="icon" href="img/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/icone-180.png">
+  <link rel="preload" as="image" href="img/partida.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="css/estilo.css">
+  <script>document.documentElement.className = 'com-js';</script>
+  <script src="js/site.js" defer onerror="document.documentElement.className=''"></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="barra">
+    <a class="barra-marca" href="#inicio"><img src="img/nome-ruptura-menor.webp" width="320" height="76" alt="Ruptura, voltar ao início"></a>
+    <nav class="barra-nav" aria-label="Seções">
+      <a href="#jogo">O jogo</a>
+      <a href="#herois">Heróis</a>
+      <a href="#desafios">Desafios</a>
+      <a href="#virando">O que está virando</a>
+      <a href="#imaginamos">O que imaginamos</a>
+      <a href="https://github.com/SrEsteves" rel="me">GitHub</a>
+    </nav>
+    <details class="menu">
+      <summary>Seções</summary>
+      <nav aria-label="Seções">
+        <a href="#jogo">O jogo</a>
+        <a href="#herois">Heróis</a>
+        <a href="#desafios">Desafios</a>
+        <a href="#virando">O que está virando</a>
+        <a href="#imaginamos">O que imaginamos</a>
+        <a href="https://github.com/SrEsteves" rel="me">GitHub</a>
+      </nav>
+    </details>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+
+    <section class="abertura" id="inicio" aria-labelledby="nome">
+      <div class="abertura-fenda">
+        <div class="abertura-papel">
+          <img class="abertura-partida" src="img/partida.webp" width="1280" height="890" fetchpriority="high" alt="Partida vista de cima: Fogaréu, um herói em chamas azuis, fecha um anel de fogo em volta de Estrondo numa rua da Metrópole.">
+        </div>
+      </div>
+      <div class="abertura-texto">
+        <h1 id="nome"><img src="img/nome-ruptura.webp" width="1200" height="285" alt="Ruptura"></h1>
+        <p class="abertura-frase">Um MOBA&nbsp;5x5 para PC com heróis de quadrinho, visto de cima, numa cidade à noite.</p>
+        <p class="abertura-acoes">
+          <a class="botao botao-ouro" href="#herois">Ver os heróis</a>
+          <a class="botao botao-linha" href="#desafios">Ler os desafios</a>
+        </p>
+        <p class="abertura-nota">Já se joga uma partida contra bots. É um projeto pessoal: não está à venda nem para baixar.</p>
+      </div>
+    </section>
+
+    <section class="secao jogo" id="jogo" aria-labelledby="t-jogo">
+      <div class="miolo jogo-grade">
+        <div class="jogo-texto">
+          <h2 id="t-jogo">Dois times, três rotas e uma cidade no meio</h2>
+          <p>São cinco heróis de cada lado. Cada time sai da sua base, num canto da Metrópole, e avança por três rotas. Ganha quem derrubar o núcleo do outro.</p>
+          <p>Entre as rotas fica a selva, com monstros e objetivos que os dois times disputam.</p>
+          <h3>O que já funciona</h3>
+          <ul class="lista-barra">
+            <li>Uma partida contra bots</li>
+            <li>Escolha de rota, principal e reserva, e de herói em ordem</li>
+            <li>Dez heróis, cada um com pose e andar só dele</li>
+            <li>Loja com 59 itens</li>
+            <li>Escadas, telhados e cabos entre prédios</li>
+          </ul>
+        </div>
+        <div class="mapa">
+          <img src="img/mapa.webp" width="1434" height="996" loading="lazy" decoding="async" alt="A Metrópole inteira vista de cima: quarteirões de prédios em volta, três ruas largas ligando duas bases e, entre elas, praças, becos e um canal.">
+          <ul class="mapa-placas" aria-label="Lugares do mapa">
+            <li class="placa base-azul">Base azul</li>
+            <li class="placa base-vermelha">Base vermelha</li>
+            <li class="placa rota-topo">Topo</li>
+            <li class="placa rota-meio">Meio</li>
+            <li class="placa rota-baixo">Baixo</li>
+            <li class="placa selva">Selva</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao herois" id="herois" aria-labelledby="t-herois">
+      <div class="miolo">
+        <div class="cabeca">
+          <h2 id="t-herois">Os heróis</h2>
+          <p>Cada um tem uma passiva, três habilidades, uma suprema e um movimento só dele. Dez já entram em partida. Aqui estão sete.</p>
+        </div>
+        <div class="abas"></div>
+        <div class="fichas">
+<!-- Para pôr um herói novo: copie um <section class="ficha"> inteiro e troque os textos, as cores e as imagens. A aba aparece sozinha. -->
+          <section class="ficha ativa" id="estopim" data-nome="Estopim" style="--cor-clara:#d58a35;--cor:#8c2f38;--cor-funda:#4a1c14;--arte-x:100%;--arte-dir:0px">
+            <div class="ficha-arte">
+              <img class="ficha-heroi" src="img/herois/estopim.webp" width="900" height="997" loading="lazy" decoding="async" alt="Estopim, de armadura vinho com uma rachadura acesa no peito, dispara um raio amarelo pela palma da mão.">
+              <h3 class="ficha-nome"><img src="img/herois/estopim-nome.webp" width="560" height="159" loading="lazy" decoding="async" alt="Estopim"></h3>
+            </div>
+            <div class="ficha-texto">
+              <p class="ficha-titulo">O Artífice de Reator Instável</p>
+              <p class="ficha-classe">Atirador</p>
+              <blockquote class="ficha-fala"><p>“Eu ligo a armadura inteira e escolho em que tiro despejar tudo.”</p></blockquote>
+              <ul class="golpes">
+                <li><img src="img/herois/estopim-p.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><span class="tecla tecla-passiva">Passiva</span> Reator Instável</p><p>Usar a armadura esquenta. O próximo tiro gasta esse calor e fura armadura.</p></div></li>
+                <li><img src="img/herois/estopim-q.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">Q</kbd> Pulso Direto</p><p>Carrega a palma e solta um raio reto.</p></div></li>
+                <li><img src="img/herois/estopim-w.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">W</kbd> Um para Cada</p><p>Passa a mira por até quatro inimigos e manda quatro mísseis.</p></div></li>
+                <li><img src="img/herois/estopim-e.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">E</kbd> Decolagem</p><p>Decola, passa por cima de tudo e atira lá do alto.</p></div></li>
+                <li><img src="img/herois/estopim-r.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">R</kbd> Massa Crítica</p><p>O canhão abre um feixe que segue o mouse. Depois a armadura apaga.</p></div></li>
+                <li><img src="img/herois/estopim-f.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">F</kbd> Planeio</p><p>Fica voando acima dos prédios o quanto quiser.</p></div></li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="ficha" id="estrondo" data-nome="Estrondo" style="--cor-clara:#7f82c4;--cor:#544c94;--cor-funda:#1f1d44">
+            <div class="ficha-arte">
+              <img class="ficha-heroi" src="img/herois/estrondo.webp" width="1100" height="905" loading="lazy" decoding="async" alt="Estrondo, de capa roxa rasgada e máscara, ergue um martelo de cabo comprido.">
+              <h3 class="ficha-nome"><img src="img/herois/estrondo-nome.webp" width="560" height="155" loading="lazy" decoding="async" alt="Estrondo"></h3>
+            </div>
+            <div class="ficha-texto">
+              <p class="ficha-titulo">O Arauto do Trovão</p>
+              <p class="ficha-classe">Lutador</p>
+              <blockquote class="ficha-fala"><p>“Onde o meu martelo está, o raio cai. E só eu o levanto.”</p></blockquote>
+              <ul class="golpes">
+                <li><img src="img/herois/estrondo-p.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><span class="tecla tecla-passiva">Passiva</span> Carga Estática</p><p>O raio que cai no martelo carrega o próximo golpe dele e dos aliados por perto.</p></div></li>
+                <li><img src="img/herois/estrondo-q.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">Q</kbd> Queda do Martelo</p><p>Joga o martelo, que fica em pé no chão até ser chamado de volta.</p></div></li>
+                <li><img src="img/herois/estrondo-w.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">W</kbd> Descarga</p><p>O raio cai onde o martelo está e salta de inimigo em inimigo.</p></div></li>
+                <li><img src="img/herois/estrondo-e.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">E</kbd> Arrasto</p><p>Gira o martelo e é arrastado por ele, por cima de parede e de gente.</p></div></li>
+                <li><img src="img/herois/estrondo-r.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">R</kbd> Trovão Cravado</p><p>Larga o martelo em cima de um inimigo, que fica preso embaixo.</p></div></li>
+                <li><img src="img/herois/estrondo-f.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">F</kbd> Para-Raios</p><p>Ergue o martelo e, por seis segundos, cada golpe solta mais um raio.</p></div></li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="ficha" id="baluarte" data-nome="Baluarte" style="--cor-clara:#6795ad;--cor:#3c6076;--cor-funda:#152b37">
+            <div class="ficha-arte">
+              <img class="ficha-heroi" src="img/herois/baluarte.webp" width="800" height="1002" loading="lazy" decoding="async" alt="Baluarte, de capacete azul e couraça clara, avança atrás de um escudo de placas.">
+              <h3 class="ficha-nome"><img src="img/herois/baluarte-nome.webp" width="560" height="133" loading="lazy" decoding="async" alt="Baluarte"></h3>
+            </div>
+            <div class="ficha-texto">
+              <p class="ficha-titulo">A Vanguarda de Escudo</p>
+              <p class="ficha-classe">Tanque</p>
+              <blockquote class="ficha-fala"><p>“Eu tenho um escudo só, e escolho quem ele protege agora.”</p></blockquote>
+              <ul class="golpes">
+                <li><img src="img/herois/baluarte-p.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><span class="tecla tecla-passiva">Passiva</span> Guarda Aberta</p><p>Sem o escudo no braço, bate mais e apanha mais.</p></div></li>
+                <li><img src="img/herois/baluarte-q.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">Q</kbd> Tabela</p><p>O escudo bate em um, no outro, na parede, e volta.</p></div></li>
+                <li><img src="img/herois/baluarte-w.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">W</kbd> Troco</p><p>Segura o escudo de frente e devolve o tiro para onde mirar.</p></div></li>
+                <li><img src="img/herois/baluarte-e.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">E</kbd> Cabeça de Ponte</p><p>Finca o escudo e avança de ombro. O escudo no chão vira degrau para os aliados.</p></div></li>
+                <li><img src="img/herois/baluarte-r.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">R</kbd> Formação</p><p>Entrega uma placa a cada aliado. Depois todas voltam cortando.</p></div></li>
+                <li><img src="img/herois/baluarte-f.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">F</kbd> Degrau de Escudo</p><p>Encosta o escudo na parede, pisa nele e passa para o outro lado.</p></div></li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="ficha" id="talho" data-nome="Talho" style="--cor-clara:#b86a33;--cor:#4a4a52;--cor-funda:#14181f">
+            <div class="ficha-arte">
+              <img class="ficha-heroi" src="img/herois/talho.webp" width="1200" height="835" loading="lazy" decoding="async" alt="Talho, de máscara laranja, salta de braços abertos com uma lâmina em cada punho.">
+              <h3 class="ficha-nome"><img src="img/herois/talho-nome.webp" width="560" height="193" loading="lazy" decoding="async" alt="Talho"></h3>
+            </div>
+            <div class="ficha-texto">
+              <p class="ficha-titulo">O Caçador de Lâminas</p>
+              <p class="ficha-classe">Lutador</p>
+              <blockquote class="ficha-fala"><p>“Eu sinto o cheiro do seu sangue, e quando você acha que me matou é a minha vez.”</p></blockquote>
+              <ul class="golpes">
+                <li><img src="img/herois/talho-p.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><span class="tecla tecla-passiva">Passiva</span> Sangria</p><p>Quem ele corta deixa um rastro de gotas, e ele corre mais em cima dele.</p></div></li>
+                <li><img src="img/herois/talho-q.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">Q</kbd> Avanço Cortante</p><p>Avança em linha, cortando quem estiver no caminho.</p></div></li>
+                <li><img src="img/herois/talho-w.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">W</kbd> Retalhar</p><p>Até oito cortes seguidos, cada um mais rápido que o outro.</p></div></li>
+                <li><img src="img/herois/talho-e.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">E</kbd> Me Joga</p><p>Um aliado o pega e o arremessa em cima do inimigo.</p></div></li>
+                <li><img src="img/herois/talho-r.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">R</kbd> Sangue Frio</p><p>Por alguns segundos, a vida dele não desce de 1.</p></div></li>
+                <li><img src="img/herois/talho-f.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">F</kbd> Tocaia</p><p>Perto de um arbusto, arranca mais rápido e não esbarra em ninguém.</p></div></li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="ficha" id="macico" data-nome="Maciço" style="--cor-clara:#8d7f4e;--cor:#5a5630;--cor-funda:#201e10">
+            <div class="ficha-arte">
+              <img class="ficha-heroi" src="img/herois/macico.webp" width="820" height="1011" loading="lazy" decoding="async" alt="Maciço, um colosso de pedra com veios magenta, carrega um pedaço da rua no ombro.">
+              <h3 class="ficha-nome"><img src="img/herois/macico-nome.webp" width="560" height="203" loading="lazy" decoding="async" alt="Maciço"></h3>
+            </div>
+            <div class="ficha-texto">
+              <p class="ficha-titulo">O Colosso de Rocha</p>
+              <p class="ficha-classe">Tanque</p>
+              <blockquote class="ficha-fala"><p>“Cada golpe seu põe mais uma pedra em mim, e eu devolvo com as mãos.”</p></blockquote>
+              <ul class="golpes">
+                <li><img src="img/herois/macico-p.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><span class="tecla tecla-passiva">Passiva</span> Ira</p><p>Quanto mais apanha, maior fica.</p></div></li>
+                <li><img src="img/herois/macico-q.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">Q</kbd> Arrancar o Chão</p><p>Arranca um pedaço da rua, anda com ele e joga.</p></div></li>
+                <li><img src="img/herois/macico-w.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">W</kbd> Palma Seca</p><p>Bate as mãos, e o ar apaga os tiros que vêm de frente.</p></div></li>
+                <li><img src="img/herois/macico-e.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">E</kbd> Salto Sísmico</p><p>Agacha e salta por cima da cidade. A queda joga todos para o alto.</p></div></li>
+                <li><img src="img/herois/macico-r.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">R</kbd> Boneco de Pano</p><p>Pega um inimigo, bate de um lado, bate do outro e joga nos amigos dele.</p></div></li>
+                <li><img src="img/herois/macico-f.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">F</kbd> Pela Beira</p><p>Na beira de um vão, crava os braços na borda e atravessa.</p></div></li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="ficha" id="levante" data-nome="Levante" style="--cor-clara:#c8733a;--cor:#4c5f80;--cor-funda:#141d2e">
+            <div class="ficha-arte">
+              <img class="ficha-heroi" src="img/herois/levante.webp" width="820" height="997" loading="lazy" decoding="async" alt="Levante, de cabelo ruivo e olhos em brasa, flutua com um hidrante e uma lata em chamas ao redor.">
+              <h3 class="ficha-nome"><img src="img/herois/levante-nome.webp" width="560" height="140" loading="lazy" decoding="async" alt="Levante"></h3>
+            </div>
+            <div class="ficha-texto">
+              <p class="ficha-titulo">A Voz da Central</p>
+              <p class="ficha-classe">Maga</p>
+              <blockquote class="ficha-fala"><p>“Na calma eu seguro; na fúria eu solto.”</p></blockquote>
+              <ul class="golpes">
+                <li><img src="img/herois/levante-p.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><span class="tecla tecla-passiva">Passiva</span> Linha Cruzada</p><p>O golpe dela mostra para onde o inimigo vai.</p></div></li>
+                <li><img src="img/herois/levante-q.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">Q</kbd> Vem</p><p>Puxa uma coisa da rua, que vem até ela atropelando quem estiver no meio.</p></div></li>
+                <li><img src="img/herois/levante-w.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">W</kbd> Parou no Ar</p><p>Segura os tiros no ar e joga todos de volta.</p></div></li>
+                <li><img src="img/herois/levante-e.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">E</kbd> Abraço</p><p>A rua fecha em volta dela como escudo, ou ergue um amigo para longe.</p></div></li>
+                <li><img src="img/herois/levante-r.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">R</kbd> Fora do Gancho</p><p>Por oito segundos as teclas viram fogo: um táxi em chamas, pedras e o chão que desaba.</p></div></li>
+                <li><img src="img/herois/levante-f.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">F</kbd> Ponto de Escuta</p><p>Sobe e fica voando alto o quanto quiser.</p></div></li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="ficha" id="fogareu" data-nome="Fogaréu" style="--cor-clara:#2f62b8;--cor:#17398a;--cor-funda:#060f2a;--arte-y:52%">
+            <div class="ficha-arte">
+              <img class="ficha-heroi" src="img/herois/fogareu.webp" width="1300" height="813" loading="lazy" decoding="async" alt="Fogaréu, com o corpo em chamas azuis, voa deixando um rastro de fogo.">
+              <h3 class="ficha-nome"><img src="img/herois/fogareu-nome.webp" width="560" height="156" loading="lazy" decoding="async" alt="Fogaréu"></h3>
+            </div>
+            <div class="ficha-texto">
+              <p class="ficha-titulo">O Que Não Pousa</p>
+              <p class="ficha-classe">Mago</p>
+              <blockquote class="ficha-fala"><p>“Eu voo sempre, e é o voo que paga o meu fogo.”</p></blockquote>
+              <ul class="golpes">
+                <li><img src="img/herois/fogareu-p.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><span class="tecla tecla-passiva">Passiva</span> Rasante</p><p>Voa o tempo todo. Voar rente ao chão enche o Vento, que paga as teclas.</p></div></li>
+                <li><img src="img/herois/fogareu-q.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">Q</kbd> Bola Viva</p><p>Lança uma bola de fogo sem parar de voar.</p></div></li>
+                <li><img src="img/herois/fogareu-w.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">W</kbd> Turbina</p><p>Sopra um jato de fogo. Voando para o lado contrário, vai mais rápido.</p></div></li>
+                <li><img src="img/herois/fogareu-e.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">E</kbd> Volta Fechada</p><p>Fecha um anel de fogo. Quem atravessa a chama se queima.</p></div></li>
+                <li><img src="img/herois/fogareu-r.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">R</kbd> Sol a Pino</p><p>Lança um sol, que encolhe e explode.</p></div></li>
+                <li><img src="img/herois/fogareu-f.webp" width="128" height="128" loading="lazy" decoding="async" alt=""><div><p class="golpe-nome"><kbd class="tecla">F</kbd> Arremetida</p><p>Sobe por cima dos prédios e pode cair como cometa em cima de alguém.</p></div></li>
+              </ul>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao altura" id="altura" aria-labelledby="t-altura">
+      <div class="miolo altura-grade">
+        <div class="altura-texto">
+          <h2 id="t-altura">Telhado também é caminho</h2>
+          <p>Qualquer herói sobe pela escada, luta lá em cima e pula de volta para a rua. Há até quem ande na parede.</p>
+          <p>Quatro cabos ligam telhados. Dá para deslizar por eles, e dá para cortar.</p>
+          <p>Quem voa passa por cima do prédio inteiro. Em troca, os dois times o enxergam, e um golpe que atordoa derruba.</p>
+        </div>
+        <div class="quadro altura-voo"><img src="img/altura-voo.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Levante, Estopim e Fogaréu voam sobre um telhado enquanto Maciço e Talho lutam na rua embaixo."></div>
+        <article class="altura-item altura-escada">
+          <div class="quadro"><img src="img/altura-escada.webp" width="1040" height="609" loading="lazy" decoding="async" alt="Talho acaba de subir uma escada vermelha e pisa na beira do telhado, ao lado de uma caixa-d’água."></div>
+          <h3>Escada de incêndio</h3>
+          <p>A Metrópole tem 64 lugares por onde subir a pé.</p>
+        </article>
+        <article class="altura-item altura-caixa">
+          <div class="quadro"><img src="img/altura-caixa.webp" width="1100" height="707" loading="lazy" decoding="async" alt="Uma caixa-d’água tombada na rua, com a água correndo por cima das tropas e de Baluarte."></div>
+          <h3>Caixa-d’água que tomba</h3>
+          <p>Três golpes derrubam. A água apaga o fogo e deixa lento quem está embaixo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao duplas" id="duplas" aria-labelledby="t-duplas">
+      <div class="miolo">
+        <div class="cabeca">
+          <h2 id="t-duplas">Golpes feitos a dois</h2>
+          <p>Quatro duplas têm uma habilidade que só existe com os dois juntos, no mesmo time. Um chama, o outro responde. Aqui estão três.</p>
+        </div>
+        <article class="dupla">
+          <div class="dupla-gente">
+            <span class="dupla-rosto" style="--cor-clara:#7f82c4;--cor-funda:#2f2d5e"><img src="img/herois/estrondo-retrato.webp" width="400" height="500" loading="lazy" decoding="async" alt="Estrondo"></span>
+            <span class="dupla-rosto" style="--cor-clara:#6795ad;--cor-funda:#233e4d"><img src="img/herois/baluarte-retrato.webp" width="400" height="500" loading="lazy" decoding="async" alt="Baluarte"></span>
+          </div>
+          <div class="dupla-texto">
+            <h3>Bate o Sino</h3>
+            <p>O martelo de Estrondo cai no escudo de Baluarte, e o trovão varre a rua.</p>
+          </div>
+          <div class="quadro dupla-foto"><img src="img/dupla-sino.webp" width="640" height="515" loading="lazy" decoding="async" alt="Um leque de raios azuis sai do escudo de Baluarte e pega três inimigos."></div>
+        </article>
+        <article class="dupla">
+          <div class="dupla-gente">
+            <span class="dupla-rosto" style="--cor-clara:#8d7f4e;--cor-funda:#3c3820"><img src="img/herois/macico-retrato.webp" width="400" height="500" loading="lazy" decoding="async" alt="Maciço"></span>
+            <span class="dupla-rosto" style="--cor-clara:#b86a33;--cor-funda:#303741"><img src="img/herois/talho-retrato.webp" width="400" height="500" loading="lazy" decoding="async" alt="Talho"></span>
+          </div>
+          <div class="dupla-texto">
+            <h3>Arremesso Especial</h3>
+            <p>Maciço gira Talho pelo cinto e o joga, com as lâminas na frente.</p>
+          </div>
+          <div class="quadro dupla-foto"><img src="img/dupla-arremesso.webp" width="770" height="458" loading="lazy" decoding="async" alt="Talho voa esticado, lâminas na frente, e acerta Estrondo."></div>
+        </article>
+        <article class="dupla">
+          <div class="dupla-gente">
+            <span class="dupla-rosto" style="--cor-clara:#d58a35;--cor-funda:#5a2a14"><img src="img/herois/estopim-retrato.webp" width="400" height="500" loading="lazy" decoding="async" alt="Estopim"></span>
+            <span class="dupla-rosto" style="--cor-clara:#6795ad;--cor-funda:#233e4d"><img src="img/herois/baluarte-retrato.webp" width="400" height="500" loading="lazy" decoding="async" alt="Baluarte"></span>
+          </div>
+          <div class="dupla-texto">
+            <h3>Leque de Luz</h3>
+            <p>O raio de Estopim bate no escudo de Baluarte e abre em cinco.</p>
+          </div>
+          <div class="quadro dupla-foto"><img src="img/dupla-leque.webp" width="800" height="414" loading="lazy" decoding="async" alt="Cinco feixes de luz saem do escudo de Baluarte e acertam três inimigos."></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao desafios" id="desafios" aria-labelledby="t-desafios">
+      <div class="miolo">
+        <h2 id="t-desafios">Os desafios até aqui</h2>
+
+        <article class="virada">
+          <div class="par par-cidade">
+            <img class="par-antes" src="img/antes-cidade.webp" width="632" height="540" loading="lazy" decoding="async" alt="O primeiro protótipo: prédios em forma de caixa colorida e bonecos de cápsula.">
+            <div class="par-fenda"><div class="par-papel"><img class="par-depois" src="img/depois-cidade.webp" width="1100" height="723" loading="lazy" decoding="async" alt="A mesma rota no jogo de hoje: rua de pedra, parque, prédios de tijolo e duas tropas brigando."></div></div>
+            <span class="placa par-data-antes">21 de dezembro</span>
+            <span class="placa par-data-depois">23 de dezembro</span>
+          </div>
+          <div class="virada-texto">
+            <h3>O primeiro protótipo foi para o lixo</h3>
+            <p>Ele rodava no navegador, com prédios e bonecos feitos por script. Foi jogado fora logo no começo, e o jogo recomeçou no Godot, só para&nbsp;PC.</p>
+          </div>
+        </article>
+
+        <article class="virada virada-b">
+          <div class="par par-raio">
+            <img class="par-antes" src="img/antes-raio.webp" width="670" height="670" loading="lazy" decoding="async" alt="O disparo antigo de Estopim: três formas chapadas, amarelas e vermelhas, com contorno preto.">
+            <div class="par-fenda"><div class="par-papel"><img class="par-depois" src="img/depois-raio.webp" width="960" height="492" loading="lazy" decoding="async" alt="O raio atual de Estopim: um feixe de fogo com brilho e fumaça atravessa dois inimigos."></div></div>
+            <span class="placa par-data-antes">22 de dezembro</span>
+            <span class="placa par-data-depois">24 de dezembro</span>
+          </div>
+          <div class="virada-texto">
+            <h3>Os efeitos pareciam de brinquedo</h3>
+            <p>Fogo e raio eram formas chapadas, sem corpo. Só funcionou quando viraram 3D, com volume, luz e transparência.</p>
+          </div>
+        </article>
+
+        <div class="outros">
+          <article>
+            <h3>Nove heróis genéricos</h3>
+            <p>Os nove primeiros caberiam em qualquer jogo. Saíram todos, e o elenco recomeçou do zero.</p>
+          </article>
+          <article>
+            <h3>Som de computador</h3>
+            <p>Os golpes eram sintetizados e soavam falsos. Hoje são montados com gravações reais.</p>
+          </article>
+          <article>
+            <h3>Parede, telhado e voo</h3>
+            <p>Subir e voar muda a luta inteira. O trabalho é deixar isso justo sem proibir nada.</p>
+          </article>
+          <article>
+            <h3>Placa de vídeo simples</h3>
+            <p>O jogo roda num notebook com vídeo integrado, mirando 60&nbsp;quadros por segundo. Cada efeito tem um teto de custo.</p>
+          </article>
+          <article>
+            <h3>Bots que decidem como gente</h3>
+            <p>Ensinar a regra é fácil. Difícil é ensinar a hora de recuar, de voltar à base e de brigar em grupo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao virando" id="virando" aria-labelledby="t-virando">
+      <div class="miolo virando-grade">
+        <h2 id="t-virando">O que está virando</h2>
+        <div class="quadro obra-bruto"><img src="img/bruto.webp" width="1100" height="682" loading="lazy" decoding="async" alt="Baluarte enfrenta o Bruto, um monstro grande com pedras nas costas, numa rua molhada."></div>
+        <div class="quadro obra-caes"><img src="img/caes.webp" width="700" height="556" loading="lazy" decoding="async" alt="Quatro cães de esgoto, magros e de costas espinhosas, cercam Baluarte, que se defende com o escudo."></div>
+        <article class="obra">
+          <h3>Monstros da selva em 3D</h3>
+          <p>O Bruto foi o primeiro com corpo e movimento próprios. Os cães de esgoto, que atacam em bando, acabaram de entrar. Os outros vêm um por vez.</p>
+        </article>
+        <article class="obra">
+          <h3>Bots que pensam como jogador</h3>
+          <p>Primeiro veio um estudo dos conceitos de MOBA. Agora cada conceito vira decisão: quando trocar golpes, quando recuar, quando ajudar outra rota.</p>
+        </article>
+        <article class="obra">
+          <h3>Heróis novos</h3>
+          <p>O elenco continua crescendo. Cada um passa por desenho, modelo 3D, movimento, efeito e som antes de entrar.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao imaginamos" id="imaginamos" aria-labelledby="t-imaginamos">
+      <div class="miolo cabeca">
+        <h2 id="t-imaginamos">O que imaginamos</h2>
+        <p>Três mundos, com o mapa sorteado a cada partida. Cada herói rende mais ou menos conforme o terreno.</p>
+      </div>
+      <ul class="mundos">
+        <li>
+          <img class="mundo-arte" src="img/mundo-metropole.webp" width="1280" height="709" loading="lazy" decoding="async" alt="Pintura da Metrópole: prédios antigos, trilho elevado e uma rachadura acesa no asfalto.">
+          <div class="mundo-texto">
+            <p class="placa">Já se joga</p>
+            <h3>Metrópole</h3>
+            <p>Uma cidade à noite, com prédios colados, becos e escada de incêndio. Bom para quem escala.</p>
+          </div>
+        </li>
+        <li>
+          <img class="mundo-arte" src="img/mundo-seivara.webp" width="960" height="1110" loading="lazy" decoding="async" alt="Desenho de Seivara: terraços de pedra clara com escadas em volta de uma praça redonda, no meio da mata.">
+          <div class="mundo-texto">
+            <p class="placa">Desenho de conceito</p>
+            <h3>Seivara</h3>
+            <p>Uma cidade avançada que não derrubou a mata. Anda-se por cima, de teto em teto. É a próxima a ser construída, e o mapa ainda não existe no jogo.</p>
+          </div>
+        </li>
+        <li>
+          <img class="mundo-arte" src="img/mundo-pedreira.webp" width="960" height="1111" loading="lazy" decoding="async" alt="Desenho da Pedreira: arquibancada cavada na rocha, um portão com luz de fogo atrás das grades e chão de terra vermelha.">
+          <div class="mundo-texto">
+            <p class="placa">Desenho de conceito</p>
+            <h3>Pedreira</h3>
+            <p>Um planeta de rocha onde cada clareira virou arena. Briga-se no aberto. O mapa ainda não existe no jogo.</p>
+          </div>
+        </li>
+      </ul>
+      <div class="miolo ligas-grade">
+        <div class="ligas-texto">
+          <h3>Uma ranqueada contra bots</h3>
+          <p>Sete ligas, de Bronze a God. A cada uma, os bots erram menos.</p>
+          <ol class="ligas">
+            <li><img src="img/liga-bronze.webp" width="221" height="260" loading="lazy" decoding="async" alt="">Bronze</li>
+            <li><img src="img/liga-prata.webp" width="253" height="260" loading="lazy" decoding="async" alt="">Prata</li>
+            <li><img src="img/liga-ouro.webp" width="277" height="260" loading="lazy" decoding="async" alt="">Ouro</li>
+            <li><img src="img/liga-platina.webp" width="263" height="260" loading="lazy" decoding="async" alt="">Platina</li>
+            <li><img src="img/liga-diamante.webp" width="249" height="260" loading="lazy" decoding="async" alt="">Diamante</li>
+            <li><img src="img/liga-mestre.webp" width="227" height="260" loading="lazy" decoding="async" alt="">Mestre</li>
+            <li><img src="img/liga-god.webp" width="393" height="260" loading="lazy" decoding="async" alt="">God</li>
+          </ol>
+        </div>
+        <div class="ligas-texto">
+          <h3>Mais heróis e mais duplas</h3>
+          <p>Cada herói novo pode abrir uma parceria, e cada parceria pede um golpe feito pelos dois.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao feito" id="feito" aria-labelledby="t-feito">
+      <div class="miolo">
+        <div class="cabeca">
+          <h2 id="t-feito">Como o jogo é feito</h2>
+          <p>Uma pessoa dirige, joga e aprova. Agentes de IA programam, modelam, sonorizam e testam. O motor é o Godot&nbsp;4.8, e o trabalho começou em 21&nbsp;de dezembro de&nbsp;2026.</p>
+        </div>
+        <ol class="caminho">
+          <li class="caminho-quem"><span>Jogador</span><span>Bot</span></li>
+          <li class="caminho-passo"><div><h3>Regras</h3><p>30 passos por segundo, separadas da imagem.</p></div></li>
+          <li class="caminho-passo"><div><h3>Imagem e som</h3><p>Só mostram o que as regras decidiram.</p></div></li>
+        </ol>
+        <p class="feito-nota">Jogador e bot mandam ordens pelo mesmo caminho, então o bot não tem como trapacear. E, com as mesmas ordens, a partida sai sempre igual.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fim">
+    <div class="miolo">
+      <img class="fim-letreiro" src="img/nome-ruptura.webp" width="1200" height="285" loading="lazy" decoding="async" alt="Ruptura">
+      <p class="fim-frase">Projeto pessoal, sem fins comerciais, feito para aprender. Não está à venda nem para baixar.</p>
+      <p><a class="botao botao-linha" href="https://github.com/SrEsteves" rel="me">SrEsteves no GitHub</a></p>
+      <p class="fim-data">Página atualizada em 24&nbsp;de dezembro de&nbsp;2026.</p>
+    </div>
+  </footer>
+</body>
+</html>
